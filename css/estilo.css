@@ -1,0 +1,9 @@
+body{background-color: rgb(213, 255, 255);
+color: black;}
+table,td{
+    border: 2px solid rgb(255, 178, 89);
+    border-collapse: collapse;
+}
+td{
+    padding: 7px;
+}
